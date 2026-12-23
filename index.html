@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кофейный Минск: объёмы напитков, словарь и цифры</title>
+<meta name="description" content="Сколько миллилитров в капучино и флэт уайте, что значат 43 кофейных термина и сколько кофеен в каждом районе Минска. Открытые данные Kavabanga.">
+<link rel="canonical" href="https://kavabanga-by.github.io/minsk-coffee/">
+<link rel="icon" href="logo.webp" type="image/webp">
+<meta property="og:title" content="Кофейный Минск: объёмы напитков, словарь и цифры">
+<meta property="og:description" content="Сколько миллилитров в капучино и флэт уайте, что значат 43 кофейных термина и сколько кофеен в каждом районе Минска. Открытые данные Kavabanga.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kavabanga-by.github.io/minsk-coffee/">
+<meta property="og:image" content="https://kavabanga-by.github.io/minsk-coffee/app-map.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Кофейный Минск: словарь и статистика","description":"Сколько миллилитров в капучино и флэт уайте, что значат 43 кофейных термина и сколько кофеен в каждом районе Минска. Открытые данные Kavabanga.","url":"https://kavabanga-by.github.io/minsk-coffee/","inLanguage":"ru","license":"https://creativecommons.org/licenses/by/4.0/","dateModified":"2026-12-23","creator":{"@type":"Organization","name":"Kavabanga","url":"https://kavabanga.by"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://kavabanga-by.github.io/minsk-coffee/data/coffee-dictionary.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://kavabanga-by.github.io/minsk-coffee/data/coffee-drinks.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://kavabanga-by.github.io/minsk-coffee/data/minsk-coffee-stats.csv"}]}</script>
+<style>
+:root{--bg:#0f2038;--ink:#f2e8dc;--soft:#a8b8cc;--line:#274668;--orange:#f5921e;--peach:#ffb066}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main,header,footer{max-width:860px;margin:0 auto;padding:0 20px}
+header{padding-top:36px}
+a{color:var(--peach);text-underline-offset:3px}
+a:hover{color:#fff}
+a:focus-visible{outline:2px solid var(--orange);outline-offset:3px;border-radius:3px}
+.brand{display:inline-flex;align-items:center;gap:12px;color:var(--ink);font-weight:700;text-decoration:none}
+.brand img{width:52px;height:52px}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.15;margin:28px 0 16px;text-wrap:balance}
+h2{font-size:clamp(23px,4vw,30px);line-height:1.25;margin:64px 0 10px;text-wrap:balance}
+h3{font-size:18px;margin:26px 0 6px}
+p{margin:0 0 14px;max-width:66ch}
+.soft{color:var(--soft)}
+.rows{list-style:none;margin:24px 0 0;padding:0}
+.rows li{display:grid;grid-template-columns:190px 1fr 104px;gap:16px;align-items:center;padding:7px 0}
+.track{height:14px;background:rgba(255,255,255,.07);border-radius:4px;position:relative}
+.bar{position:absolute;top:0;bottom:0;background:var(--orange);border-radius:4px}
+.val{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.terms{line-height:2}
+.terms a,.nb{white-space:nowrap}
+.files{padding-left:20px}
+figure{margin:20px 0}
+figure img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+figcaption{margin-top:6px;font-size:14px;color:var(--soft)}
+footer{margin-top:72px;padding-top:24px;padding-bottom:48px;border-top:1px solid var(--line);color:var(--soft)}
+@media(max-width:600px){.rows li{grid-template-columns:1fr auto;gap:2px 12px;padding:9px 0}.track{grid-column:1/-1;grid-row:2}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="https://kavabanga.by"><img src="logo.webp" width="52" height="52" alt="">Kavabanga</a>
+<h1>Кофейный Минск: напитки, слова и цифры</h1>
+<p>Сколько миллилитров в капучино, что такое ристретто и где в Минске больше всего кофеен. Данные собрала <a href="https://kavabanga.by">Kavabanga, карта кофеен Минска</a>, их можно брать со ссылкой на источник.</p>
+</header>
+<main>
+<section>
+<h2>Кофейни рядом с вами</h2>
+<p>В <a href="https://app.kavabanga.by">приложении Kavabanga</a> все кофейни стоят на карте, и сразу видно, какие открыты. Есть фильтры для работы, с собакой и с террасой, а <a href="https://app.kavabanga.by/?weather=1">прогноз погоды</a> подскажет, где переждать дождь.</p>
+<figure><a href="https://app.kavabanga.by"><img src="app-map.webp" width="1200" height="750" alt="Карта Kavabanga: кофейни у площади Победы в Минске, у открытых зелёная точка"></a>
+<figcaption>Карта: © участники <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></figcaption></figure>
+<p>Карта открывается в браузере без установки и входа. Для Android есть версия в <a href="https://www.rustore.ru/catalog/app/by.kavabanga.app">RuStore</a>.</p>
+</section>
+<section>
+<h2>Сколько наливают в чашку</h2>
+<p class="soft">Полоса показывает обычный объём от меньшего к большему, шкала от 0 до 350 мл. Нажмите на напиток, чтобы узнать, как его готовят.</p>
+<ul class="rows">
+<li><a href="https://kavabanga.by/dictionary/ristretto">Ристретто</a><span class="track" aria-hidden="true"><span class="bar" style="left:4.3%;width:1.4%"></span></span><span class="val">15–20 мл</span></li>
+<li><a href="https://kavabanga.by/dictionary/espresso">Эспрессо</a><span class="track" aria-hidden="true"><span class="bar" style="left:7.1%;width:1.4%"></span></span><span class="val">25–30 мл</span></li>
+<li><a href="https://kavabanga.by/dictionary/macchiato">Макиато</a><span class="track" aria-hidden="true"><span class="bar" style="left:8.6%;width:5.7%"></span></span><span class="val">30–50 мл</span></li>
+<li><a href="https://kavabanga.by/dictionary/cortado">Кортадо</a><span class="track" aria-hidden="true"><span class="bar" style="left:17.1%;width:8.6%"></span></span><span class="val">60–90 мл</span></li>
+<li><a href="https://kavabanga.by/dictionary/americano">Американо</a><span class="track" aria-hidden="true"><span class="bar" style="left:34.3%;width:17.1%"></span></span><span class="val">120–180 мл</span></li>
+<li><a href="https://kavabanga.by/dictionary/flat-white">Флэт уайт</a><span class="track" aria-hidden="true"><span class="bar" style="left:42.9%;width:8.6%"></span></span><span class="val">150–180 мл</span></li>
+<li><a href="https://kavabanga.by/dictionary/cappuccino">Капучино</a><span class="track" aria-hidden="true"><span class="bar" style="left:42.9%;width:28.6%"></span></span><span class="val">150–250 мл</span></li>
+<li><a href="https://kavabanga.by/dictionary/raf">Раф</a><span class="track" aria-hidden="true"><span class="bar" style="left:57.1%;width:28.6%"></span></span><span class="val">200–300 мл</span></li>
+<li><a href="https://kavabanga.by/dictionary/latte">Латте</a><span class="track" aria-hidden="true"><span class="bar" style="left:71.4%;width:28.6%"></span></span><span class="val">250–350 мл</span></li>
+<li><a href="https://kavabanga.by/dictionary/mocha">Мокко</a><span class="track" aria-hidden="true"><span class="bar" style="left:71.4%;width:28.6%"></span></span><span class="val">250–350 мл</span></li>
+</ul>
+</section>
+<section>
+<h2>Где в Минске больше кофеен</h2>
+<p class="soft">В каталоге 819 кофеен, данные на 23 декабря 2026 года. Часть мест не попала в границы районов, поэтому сумма меньше. Свежие цифры есть в <a href="https://kavabanga.by/stats">статистике кофеен Минска</a>.</p>
+<ul class="rows">
+<li><a href="https://kavabanga.by/shops/district/centralnyj">Центральный район</a><span class="track" aria-hidden="true"><span class="bar" style="left:0;width:100.0%"></span></span><span class="val">148</span></li>
+<li><a href="https://kavabanga.by/shops/district/frunzenskij">Фрунзенский район</a><span class="track" aria-hidden="true"><span class="bar" style="left:0;width:71.6%"></span></span><span class="val">106</span></li>
+<li><a href="https://kavabanga.by/shops/district/moskovskij">Московский район</a><span class="track" aria-hidden="true"><span class="bar" style="left:0;width:67.6%"></span></span><span class="val">100</span></li>
+<li><a href="https://kavabanga.by/shops/district/oktjabrskij">Октябрьский район</a><span class="track" aria-hidden="true"><span class="bar" style="left:0;width:64.9%"></span></span><span class="val">96</span></li>
+<li><a href="https://kavabanga.by/shops/district/sovetskij">Советский район</a><span class="track" aria-hidden="true"><span class="bar" style="left:0;width:64.2%"></span></span><span class="val">95</span></li>
+<li><a href="https://kavabanga.by/shops/district/pervomajskij">Первомайский район</a><span class="track" aria-hidden="true"><span class="bar" style="left:0;width:62.2%"></span></span><span class="val">92</span></li>
+<li><a href="https://kavabanga.by/shops/district/leninskij">Ленинский район</a><span class="track" aria-hidden="true"><span class="bar" style="left:0;width:44.6%"></span></span><span class="val">66</span></li>
+<li><a href="https://kavabanga.by/shops/district/zavodskoj">Заводской район</a><span class="track" aria-hidden="true"><span class="bar" style="left:0;width:33.1%"></span></span><span class="val">49</span></li>
+<li><a href="https://kavabanga.by/shops/district/partizanskij">Партизанский район</a><span class="track" aria-hidden="true"><span class="bar" style="left:0;width:21.6%"></span></span><span class="val">32</span></li>
+</ul>
+<h3>Что есть в кофейнях</h3>
+<p><span class="nb"><a href="https://kavabanga.by/shops/to-go">Кофе с собой</a>: 659</span>, <span class="nb"><a href="https://kavabanga.by/shops/dog-friendly">С собакой</a>: 423</span>, <span class="nb"><a href="https://kavabanga.by/shops/wifi">С Wi-Fi</a>: 386</span>, <span class="nb"><a href="https://kavabanga.by/shops/breakfast">Завтраки</a>: 359</span>, <span class="nb"><a href="https://kavabanga.by/shops/for-work">Для работы</a>: 205</span>, <span class="nb"><a href="https://kavabanga.by/shops/terrace">С террасой</a>: 87</span>, <span class="nb"><a href="https://kavabanga.by/shops/specialty">Спешелти</a>: 33</span>.</p>
+</section>
+<section>
+<h2>Кофейные слова</h2>
+<p class="soft">43 термина. Каждый ведёт на статью в <a href="https://kavabanga.by/dictionary">словаре кофемана</a>.</p>
+<h3>Напитки</h3>
+<p class="terms"><a href="https://kavabanga.by/dictionary/espresso">Эспрессо</a>, <a href="https://kavabanga.by/dictionary/ristretto">Ристретто</a>, <a href="https://kavabanga.by/dictionary/lungo">Лунго</a>, <a href="https://kavabanga.by/dictionary/americano">Американо</a>, <a href="https://kavabanga.by/dictionary/cappuccino">Капучино</a>, <a href="https://kavabanga.by/dictionary/latte">Латте</a>, <a href="https://kavabanga.by/dictionary/flat-white">Флэт уайт</a>, <a href="https://kavabanga.by/dictionary/raf">Раф</a>, <a href="https://kavabanga.by/dictionary/cortado">Кортадо</a>, <a href="https://kavabanga.by/dictionary/macchiato">Макиато</a>, <a href="https://kavabanga.by/dictionary/mocha">Мокко</a>, <a href="https://kavabanga.by/dictionary/glace">Гляссе</a>, <a href="https://kavabanga.by/dictionary/affogato">Аффогато</a>, <a href="https://kavabanga.by/dictionary/bumble">Бамбл</a>, <a href="https://kavabanga.by/dictionary/espresso-tonic">Эспрессо-тоник</a>, <a href="https://kavabanga.by/dictionary/iced-latte">Айс латте</a>, <a href="https://kavabanga.by/dictionary/cold-brew">Колд брю</a>, <a href="https://kavabanga.by/dictionary/filter-coffee">Фильтр-кофе</a>, <a href="https://kavabanga.by/dictionary/decaf">Декаф</a></p>
+<h3>Способы заваривания</h3>
+<p class="terms"><a href="https://kavabanga.by/dictionary/v60">Воронка V60</a>, <a href="https://kavabanga.by/dictionary/chemex">Кемекс</a>, <a href="https://kavabanga.by/dictionary/aeropress">Аэропресс</a>, <a href="https://kavabanga.by/dictionary/french-press">Френч-пресс</a>, <a href="https://kavabanga.by/dictionary/siphon">Сифон</a>, <a href="https://kavabanga.by/dictionary/cezve">Турка (джезва)</a>, <a href="https://kavabanga.by/dictionary/moka-pot">Гейзерная кофеварка</a></p>
+<h3>Зерно и обжарка</h3>
+<p class="terms"><a href="https://kavabanga.by/dictionary/specialty">Спешелти</a>, <a href="https://kavabanga.by/dictionary/arabica-robusta">Арабика и робуста</a>, <a href="https://kavabanga.by/dictionary/roast">Обжарка</a>, <a href="https://kavabanga.by/dictionary/single-origin">Моносорт и бленд</a>, <a href="https://kavabanga.by/dictionary/processing">Обработка зерна</a>, <a href="https://kavabanga.by/dictionary/plant-milk">Растительное молоко</a></p>
+<h3>Термины</h3>
+<p class="terms"><a href="https://kavabanga.by/dictionary/cupping">Каппинг</a>, <a href="https://kavabanga.by/dictionary/alternative">Альтернатива</a>, <a href="https://kavabanga.by/dictionary/cva">CVA</a>, <a href="https://kavabanga.by/dictionary/extraction">Экстракция</a>, <a href="https://kavabanga.by/dictionary/crema">Крема</a>, <a href="https://kavabanga.by/dictionary/tamping">Темпинг</a>, <a href="https://kavabanga.by/dictionary/latte-art">Латте-арт</a>, <a href="https://kavabanga.by/dictionary/shot">Шот</a></p>
+<h3>Оборудование</h3>
+<p class="terms"><a href="https://kavabanga.by/dictionary/tamper">Тампер</a>, <a href="https://kavabanga.by/dictionary/portafilter">Холдер (портафильтр)</a>, <a href="https://kavabanga.by/dictionary/pitcher">Питчер</a></p>
+</section>
+<section>
+<h2>Скачать данные</h2>
+<ul class="files">
+<li><a href="data/coffee-dictionary.csv">Словарь, CSV</a> или <a href="data/coffee-dictionary.json">JSON</a></li>
+<li><a href="data/coffee-drinks.csv">Объёмы напитков, CSV</a></li>
+<li><a href="data/minsk-coffee-stats.csv">Статистика кофеен, CSV</a></li>
+</ul>
+<p>Лицензия <a href="https://creativecommons.org/licenses/by/4.0/deed.ru">CC BY 4.0</a>: используйте где угодно, указав источник «Kavabanga, kavabanga.by».</p>
+</section>
+</main>
+<footer>
+<p>Сделано в <a href="https://kavabanga.by">Kavabanga</a>. Новости выходят в <a href="https://t.me/kavabanga_by">Telegram</a>, файлы лежат на <a href="https://github.com/kavabanga-by/minsk-coffee">GitHub</a>.</p>
+</footer>
+</body>
+</html>
