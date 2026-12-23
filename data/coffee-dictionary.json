@@ -1,0 +1,514 @@
+{
+  "name": "Кофейный словарь Kavabanga",
+  "source": "https://kavabanga.by/dictionary",
+  "license": "CC BY 4.0",
+  "updated": "2026-12-23",
+  "terms": [
+    {
+      "slug": "espresso",
+      "term": "Эспрессо",
+      "aliases": [
+        "espresso"
+      ],
+      "category": "Напитки",
+      "definition": "Крепкий концентрированный кофе: горячую воду под давлением около 9 бар пропускают через плотно утрамбованный молотый кофе за 25–30 секунд.",
+      "url": "https://kavabanga.by/dictionary/espresso"
+    },
+    {
+      "slug": "ristretto",
+      "term": "Ристретто",
+      "aliases": [
+        "ristretto"
+      ],
+      "category": "Напитки",
+      "definition": "Короткий эспрессо: та же порция кофе, но воды меньше — 15–20 мл. Вкус плотнее и слаще, горечи меньше.",
+      "url": "https://kavabanga.by/dictionary/ristretto"
+    },
+    {
+      "slug": "lungo",
+      "term": "Лунго",
+      "aliases": [
+        "lungo"
+      ],
+      "category": "Напитки",
+      "definition": "Длинный эспрессо: через ту же порцию кофе проливают больше воды — 50–70 мл. Вкус мягче и легче, но с горчинкой.",
+      "url": "https://kavabanga.by/dictionary/lungo"
+    },
+    {
+      "slug": "americano",
+      "term": "Американо",
+      "aliases": [
+        "americano"
+      ],
+      "category": "Напитки",
+      "definition": "Эспрессо, разбавленный горячей водой. По объёму похож на чашку фильтр-кофе, но вкус плотнее и с горчинкой эспрессо.",
+      "url": "https://kavabanga.by/dictionary/americano"
+    },
+    {
+      "slug": "cappuccino",
+      "term": "Капучино",
+      "aliases": [
+        "cappuccino",
+        "капуччино"
+      ],
+      "category": "Напитки",
+      "definition": "Эспрессо с горячим молоком и плотной молочной пеной толщиной около сантиметра. Объём обычно 150–250 мл.",
+      "url": "https://kavabanga.by/dictionary/cappuccino"
+    },
+    {
+      "slug": "latte",
+      "term": "Латте",
+      "aliases": [
+        "latte",
+        "кофе латте"
+      ],
+      "category": "Напитки",
+      "definition": "Эспрессо с большим количеством горячего молока и тонким слоем пены. Самый мягкий и молочный из классических напитков.",
+      "url": "https://kavabanga.by/dictionary/latte"
+    },
+    {
+      "slug": "flat-white",
+      "term": "Флэт уайт",
+      "aliases": [
+        "flat white",
+        "флет уайт",
+        "флэт вайт"
+      ],
+      "category": "Напитки",
+      "definition": "Двойной эспрессо или ристретто с небольшим количеством молока и тонкой бархатной микропеной. Меньше латте, но кофе чувствуется сильнее.",
+      "url": "https://kavabanga.by/dictionary/flat-white"
+    },
+    {
+      "slug": "raf",
+      "term": "Раф",
+      "aliases": [
+        "раф-кофе",
+        "raf"
+      ],
+      "category": "Напитки",
+      "definition": "Эспрессо, сливки и ванильный сахар, взбитые вместе паром. Получается сладкий напиток с плотной кремовой текстурой.",
+      "url": "https://kavabanga.by/dictionary/raf"
+    },
+    {
+      "slug": "cortado",
+      "term": "Кортадо",
+      "aliases": [
+        "cortado"
+      ],
+      "category": "Напитки",
+      "definition": "Эспрессо, «разрезанный» примерно равным количеством тёплого молока почти без пены. Маленький и крепкий молочный напиток.",
+      "url": "https://kavabanga.by/dictionary/cortado"
+    },
+    {
+      "slug": "macchiato",
+      "term": "Макиато",
+      "aliases": [
+        "macchiato",
+        "эспрессо макиато",
+        "маккиато"
+      ],
+      "category": "Напитки",
+      "definition": "Эспрессо, «запятнанный» ложкой молочной пены. Почти чистый эспрессо, лишь чуть смягчённый молоком.",
+      "url": "https://kavabanga.by/dictionary/macchiato"
+    },
+    {
+      "slug": "mocha",
+      "term": "Мокко",
+      "aliases": [
+        "мока",
+        "mocha",
+        "мокачино"
+      ],
+      "category": "Напитки",
+      "definition": "Латте с шоколадом: эспрессо, шоколадный соус или какао и горячее молоко. Иногда со взбитыми сливками.",
+      "url": "https://kavabanga.by/dictionary/mocha"
+    },
+    {
+      "slug": "glace",
+      "term": "Гляссе",
+      "aliases": [
+        "glacé",
+        "кофе гляссе",
+        "глясе"
+      ],
+      "category": "Напитки",
+      "definition": "Кофе с шариком мороженого. Обычно охлаждённый эспрессо или американо и пломбир сверху.",
+      "url": "https://kavabanga.by/dictionary/glace"
+    },
+    {
+      "slug": "affogato",
+      "term": "Аффогато",
+      "aliases": [
+        "affogato",
+        "афогато"
+      ],
+      "category": "Напитки",
+      "definition": "Десерт из шарика ванильного мороженого, залитого горячим эспрессо.",
+      "url": "https://kavabanga.by/dictionary/affogato"
+    },
+    {
+      "slug": "bumble",
+      "term": "Бамбл",
+      "aliases": [
+        "bumble",
+        "бамбл кофе"
+      ],
+      "category": "Напитки",
+      "definition": "Холодный слоёный напиток: карамельный сироп, апельсиновый сок, лёд и эспрессо сверху.",
+      "url": "https://kavabanga.by/dictionary/bumble"
+    },
+    {
+      "slug": "espresso-tonic",
+      "term": "Эспрессо-тоник",
+      "aliases": [
+        "espresso tonic",
+        "кофе с тоником"
+      ],
+      "category": "Напитки",
+      "definition": "Холодный тоник со льдом и эспрессо сверху. Освежающий горьковато-кислый напиток.",
+      "url": "https://kavabanga.by/dictionary/espresso-tonic"
+    },
+    {
+      "slug": "iced-latte",
+      "term": "Айс латте",
+      "aliases": [
+        "iced latte",
+        "холодный латте"
+      ],
+      "category": "Напитки",
+      "definition": "Холодный латте: эспрессо, холодное молоко и лёд.",
+      "url": "https://kavabanga.by/dictionary/iced-latte"
+    },
+    {
+      "slug": "cold-brew",
+      "term": "Колд брю",
+      "aliases": [
+        "cold brew",
+        "кофе холодного заваривания"
+      ],
+      "category": "Напитки",
+      "definition": "Кофе, заваренный в холодной воде 12–24 часа. Получается мягкий, сладковатый и менее кислый напиток.",
+      "url": "https://kavabanga.by/dictionary/cold-brew"
+    },
+    {
+      "slug": "filter-coffee",
+      "term": "Фильтр-кофе",
+      "aliases": [
+        "фильтр",
+        "батч-брю",
+        "batch brew",
+        "капельный кофе"
+      ],
+      "category": "Напитки",
+      "definition": "Чёрный кофе, заваренный проливом горячей воды через бумажный фильтр — вручную или в капельной кофеварке (батч-брю).",
+      "url": "https://kavabanga.by/dictionary/filter-coffee"
+    },
+    {
+      "slug": "decaf",
+      "term": "Декаф",
+      "aliases": [
+        "decaf",
+        "кофе без кофеина"
+      ],
+      "category": "Напитки",
+      "definition": "Кофе без кофеина: из зелёного зерна удаляют почти весь кофеин (обычно 97–99%) до обжарки.",
+      "url": "https://kavabanga.by/dictionary/decaf"
+    },
+    {
+      "slug": "cupping",
+      "term": "Каппинг",
+      "aliases": [
+        "cupping",
+        "дегустация кофе"
+      ],
+      "category": "Термины",
+      "definition": "Профессиональная дегустация кофе: несколько сортов заваривают прямо в чашках и оценивают аромат и вкус по протоколу.",
+      "url": "https://kavabanga.by/dictionary/cupping"
+    },
+    {
+      "slug": "v60",
+      "term": "Воронка V60",
+      "aliases": [
+        "V60",
+        "пуровер",
+        "pour over",
+        "харио"
+      ],
+      "category": "Способы заваривания",
+      "definition": "Конусная воронка с бумажным фильтром: кофе заваривают, вручную проливая горячую воду тонкой струйкой. Даёт чистый и яркий вкус.",
+      "url": "https://kavabanga.by/dictionary/v60"
+    },
+    {
+      "slug": "chemex",
+      "term": "Кемекс",
+      "aliases": [
+        "Chemex",
+        "кемикс"
+      ],
+      "category": "Способы заваривания",
+      "definition": "Стеклянная колба-песочные часы с толстым бумажным фильтром. Даёт очень чистый, лёгкий по телу кофе.",
+      "url": "https://kavabanga.by/dictionary/chemex"
+    },
+    {
+      "slug": "aeropress",
+      "term": "Аэропресс",
+      "aliases": [
+        "AeroPress",
+        "аеропресс"
+      ],
+      "category": "Способы заваривания",
+      "definition": "Пластиковый цилиндр с поршнем: кофе настаивают, а затем продавливают через фильтр. Быстро и даёт простор для экспериментов.",
+      "url": "https://kavabanga.by/dictionary/aeropress"
+    },
+    {
+      "slug": "french-press",
+      "term": "Френч-пресс",
+      "aliases": [
+        "french press",
+        "кофейник с поршнем"
+      ],
+      "category": "Способы заваривания",
+      "definition": "Колба с поршнем и металлическим ситом: кофе крупного помола настаивают 4 минуты и отделяют гущу поршнем. Вкус плотный и насыщенный.",
+      "url": "https://kavabanga.by/dictionary/french-press"
+    },
+    {
+      "slug": "siphon",
+      "term": "Сифон",
+      "aliases": [
+        "syphon",
+        "вакуумная кофеварка"
+      ],
+      "category": "Способы заваривания",
+      "definition": "Две стеклянные колбы над горелкой: пар поднимает воду к кофе, а при остывании готовый напиток стекает вниз через фильтр.",
+      "url": "https://kavabanga.by/dictionary/siphon"
+    },
+    {
+      "slug": "cezve",
+      "term": "Турка (джезва)",
+      "aliases": [
+        "турка",
+        "джезва",
+        "cezve",
+        "кофе по-турецки",
+        "жезва"
+      ],
+      "category": "Способы заваривания",
+      "definition": "Небольшой ковшик с узким горлом: кофе очень тонкого помола варят с водой на огне или на песке. Крепкий и густой, с осадком.",
+      "url": "https://kavabanga.by/dictionary/cezve"
+    },
+    {
+      "slug": "moka-pot",
+      "term": "Гейзерная кофеварка",
+      "aliases": [
+        "мока",
+        "гейзерка",
+        "moka pot",
+        "мока-пот",
+        "кофеварка мока"
+      ],
+      "category": "Способы заваривания",
+      "definition": "Металлическая кофеварка для плиты: пар давит на воду в нижней части, и она поднимается через молотый кофе в верхнюю. Кофе получается крепкий и плотный, похожий на эспрессо.",
+      "url": "https://kavabanga.by/dictionary/moka-pot"
+    },
+    {
+      "slug": "specialty",
+      "term": "Спешелти",
+      "aliases": [
+        "specialty",
+        "спешелти-кофе",
+        "specialty coffee",
+        "спешиалти"
+      ],
+      "category": "Зерно и обжарка",
+      "definition": "Кофе высокого качества, который набрал 80 и больше баллов из 100 по оценке профессиональных дегустаторов (Q-грейдеров).",
+      "url": "https://kavabanga.by/dictionary/specialty"
+    },
+    {
+      "slug": "arabica-robusta",
+      "term": "Арабика и робуста",
+      "aliases": [
+        "арабика",
+        "робуста",
+        "arabica",
+        "robusta"
+      ],
+      "category": "Зерно и обжарка",
+      "definition": "Два главных вида кофейного дерева. Арабика ароматнее и мягче, робуста крепче, горше и содержит примерно вдвое больше кофеина.",
+      "url": "https://kavabanga.by/dictionary/arabica-robusta"
+    },
+    {
+      "slug": "roast",
+      "term": "Обжарка",
+      "aliases": [
+        "степень обжарки",
+        "светлая обжарка",
+        "тёмная обжарка",
+        "roast"
+      ],
+      "category": "Зерно и обжарка",
+      "definition": "Нагрев зелёного кофейного зерна, при котором появляются вкус и аромат. Светлая обжарка ярче и кислотнее, тёмная — горче и шоколаднее.",
+      "url": "https://kavabanga.by/dictionary/roast"
+    },
+    {
+      "slug": "single-origin",
+      "term": "Моносорт и бленд",
+      "aliases": [
+        "моносорт",
+        "бленд",
+        "single origin",
+        "blend",
+        "смесь"
+      ],
+      "category": "Зерно и обжарка",
+      "definition": "Моносорт — кофе из одной страны, региона или фермы. Бленд — смесь нескольких видов зерна для сбалансированного вкуса.",
+      "url": "https://kavabanga.by/dictionary/single-origin"
+    },
+    {
+      "slug": "processing",
+      "term": "Обработка зерна",
+      "aliases": [
+        "мытая обработка",
+        "натуральная обработка",
+        "хани",
+        "washed",
+        "natural"
+      ],
+      "category": "Зерно и обжарка",
+      "definition": "Способ, которым из ягоды кофе достают зерно и сушат его. От обработки сильно зависит вкус: мытая даёт чистоту, натуральная — фруктовость.",
+      "url": "https://kavabanga.by/dictionary/processing"
+    },
+    {
+      "slug": "plant-milk",
+      "term": "Растительное молоко",
+      "aliases": [
+        "альтернативное молоко",
+        "овсяное молоко",
+        "миндальное молоко",
+        "кокосовое молоко"
+      ],
+      "category": "Зерно и обжарка",
+      "definition": "Напиток из овса, миндаля, кокоса, сои или других растений, которым заменяют коровье молоко в кофе.",
+      "url": "https://kavabanga.by/dictionary/plant-milk"
+    },
+    {
+      "slug": "alternative",
+      "term": "Альтернатива",
+      "aliases": [
+        "альтернативные способы заваривания",
+        "альт",
+        "альтернативный кофе"
+      ],
+      "category": "Термины",
+      "definition": "Все способы приготовить кофе без эспрессо-машины: воронка, кемекс, аэропресс, френч-пресс, сифон, колд брю.",
+      "url": "https://kavabanga.by/dictionary/alternative"
+    },
+    {
+      "slug": "cva",
+      "term": "CVA",
+      "aliases": [
+        "Coffee Value Assessment",
+        "каппинг"
+      ],
+      "category": "Термины",
+      "definition": "Coffee Value Assessment — система оценки кофе от Ассоциации спешелти-кофе (SCA): кислотность, сладость, тело, послевкусие и общее впечатление.",
+      "url": "https://kavabanga.by/dictionary/cva"
+    },
+    {
+      "slug": "extraction",
+      "term": "Экстракция",
+      "aliases": [
+        "extraction",
+        "недоэкстракция",
+        "переэкстракция"
+      ],
+      "category": "Термины",
+      "definition": "Извлечение вкусовых веществ из молотого кофе водой. Недоэкстрагированный кофе кислый и пустой, переэкстрагированный — горький и вяжущий.",
+      "url": "https://kavabanga.by/dictionary/extraction"
+    },
+    {
+      "slug": "crema",
+      "term": "Крема",
+      "aliases": [
+        "crema",
+        "пенка эспрессо"
+      ],
+      "category": "Термины",
+      "definition": "Золотисто-коричневая пенка на поверхности эспрессо: эмульсия масел и пузырьков углекислого газа.",
+      "url": "https://kavabanga.by/dictionary/crema"
+    },
+    {
+      "slug": "tamping",
+      "term": "Темпинг",
+      "aliases": [
+        "темпование",
+        "темперовка",
+        "трамбовка",
+        "tamping"
+      ],
+      "category": "Термины",
+      "definition": "Утрамбовка молотого кофе в холдере тампером перед приготовлением эспрессо. Нужна для равномерной экстракции.",
+      "url": "https://kavabanga.by/dictionary/tamping"
+    },
+    {
+      "slug": "latte-art",
+      "term": "Латте-арт",
+      "aliases": [
+        "latte art",
+        "рисунок на кофе"
+      ],
+      "category": "Термины",
+      "definition": "Рисунок на поверхности кофе из молочной пены: сердечко, тюльпан, розетта, лебедь.",
+      "url": "https://kavabanga.by/dictionary/latte-art"
+    },
+    {
+      "slug": "shot",
+      "term": "Шот",
+      "aliases": [
+        "shot",
+        "доппио",
+        "двойной эспрессо",
+        "экстра шот"
+      ],
+      "category": "Термины",
+      "definition": "Одна порция эспрессо. Одинарный шот — около 30 мл, двойной (доппио) — около 60 мл.",
+      "url": "https://kavabanga.by/dictionary/shot"
+    },
+    {
+      "slug": "tamper",
+      "term": "Тампер",
+      "aliases": [
+        "темпер",
+        "tamper"
+      ],
+      "category": "Оборудование",
+      "definition": "Инструмент с плоской металлической подошвой, которым утрамбовывают молотый кофе в холдере.",
+      "url": "https://kavabanga.by/dictionary/tamper"
+    },
+    {
+      "slug": "portafilter",
+      "term": "Холдер (портафильтр)",
+      "aliases": [
+        "холдер",
+        "портафильтр",
+        "рожок",
+        "portafilter",
+        "рожок для кофемашины"
+      ],
+      "category": "Оборудование",
+      "definition": "Съёмная ручка кофемашины с металлической корзиной, в которую насыпают и утрамбовывают молотый кофе.",
+      "url": "https://kavabanga.by/dictionary/portafilter"
+    },
+    {
+      "slug": "pitcher",
+      "term": "Питчер",
+      "aliases": [
+        "пичер",
+        "молочник",
+        "pitcher"
+      ],
+      "category": "Оборудование",
+      "definition": "Металлический кувшин с носиком, в котором взбивают молоко паром и рисуют латте-арт.",
+      "url": "https://kavabanga.by/dictionary/pitcher"
+    }
+  ]
+}

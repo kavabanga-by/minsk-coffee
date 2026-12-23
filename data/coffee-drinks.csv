@@ -1,0 +1,11 @@
+﻿slug,drink,volume_ml_min,volume_ml_max,espresso_base,milk,foam,url
+espresso,Эспрессо,25,30,1 порция,нет,крема,https://kavabanga.by/dictionary/espresso
+ristretto,Ристретто,15,20,1 короткая порция,нет,крема,https://kavabanga.by/dictionary/ristretto
+macchiato,Макиато,30,50,1 порция,ложка,немного,https://kavabanga.by/dictionary/macchiato
+cortado,Кортадо,60,90,1 порция,≈ 1:1,почти нет,https://kavabanga.by/dictionary/cortado
+flat-white,Флэт уайт,150,180,2 порции,мало,тонкая,https://kavabanga.by/dictionary/flat-white
+cappuccino,Капучино,150,250,1–2 порции,среднее,≈ 1 см,https://kavabanga.by/dictionary/cappuccino
+latte,Латте,250,350,1–2 порции,много,"≈ 0,5 см",https://kavabanga.by/dictionary/latte
+raf,Раф,200,300,1–2 порции,сливки,плотная,https://kavabanga.by/dictionary/raf
+mocha,Мокко,250,350,1–2 порции,много + шоколад,тонкая,https://kavabanga.by/dictionary/mocha
+americano,Американо,120,180,1 порция,нет (вода),нет,https://kavabanga.by/dictionary/americano

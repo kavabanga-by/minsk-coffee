@@ -1,0 +1,26 @@
+﻿group,name,count,date,url
+total,кофеен в каталоге,819,2026-12-23,https://kavabanga.by/shops
+feature,круглосуточных,7,2026-12-23,https://kavabanga.by/shops/round-the-clock
+feature,в пешей доступности от метро,573,2026-12-23,https://kavabanga.by/shops/metro
+feature,открываются до 8:00 в будни,388,2026-12-23,https://kavabanga.by/shops/early
+feature,работают до 23:00 и позже,117,2026-12-23,https://kavabanga.by/shops/late
+feature,Кофе с собой,659,2026-12-23,https://kavabanga.by/shops/to-go
+feature,С собакой,423,2026-12-23,https://kavabanga.by/shops/dog-friendly
+feature,С Wi-Fi,386,2026-12-23,https://kavabanga.by/shops/wifi
+feature,Завтраки,359,2026-12-23,https://kavabanga.by/shops/breakfast
+feature,С парковкой,274,2026-12-23,https://kavabanga.by/shops/parking
+feature,Для работы,205,2026-12-23,https://kavabanga.by/shops/for-work
+feature,Фильтр-кофе,108,2026-12-23,https://kavabanga.by/shops/filter-coffee
+feature,С террасой,87,2026-12-23,https://kavabanga.by/shops/terrace
+feature,Спешелти,33,2026-12-23,https://kavabanga.by/shops/specialty
+feature,Настольные игры,15,2026-12-23,https://kavabanga.by/shops/board-games
+feature,Растительное молоко,13,2026-12-23,https://kavabanga.by/shops/plant-milk
+district,Центральный район,148,2026-12-23,https://kavabanga.by/shops/district/centralnyj
+district,Фрунзенский район,106,2026-12-23,https://kavabanga.by/shops/district/frunzenskij
+district,Московский район,100,2026-12-23,https://kavabanga.by/shops/district/moskovskij
+district,Октябрьский район,96,2026-12-23,https://kavabanga.by/shops/district/oktjabrskij
+district,Советский район,95,2026-12-23,https://kavabanga.by/shops/district/sovetskij
+district,Первомайский район,92,2026-12-23,https://kavabanga.by/shops/district/pervomajskij
+district,Ленинский район,66,2026-12-23,https://kavabanga.by/shops/district/leninskij
+district,Заводской район,49,2026-12-23,https://kavabanga.by/shops/district/zavodskoj
+district,Партизанский район,32,2026-12-23,https://kavabanga.by/shops/district/partizanskij
