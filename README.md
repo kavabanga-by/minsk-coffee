@@ -89,3 +89,5 @@ CSV в UTF-8, открываются в Excel и Google Таблицах.
 
 - Сайт: [kavabanga.by](https://kavabanga.by)
 - Telegram: [@kavabanga_by](https://t.me/kavabanga_by)
+- Как устроена карта: [статья на DEV](https://dev.to/kavabanga/kavabanga-a-coffee-map-of-minsk-built-with-react-maplibre-and-supabase-1bal), на английском
+- Карточки проекта: [TinyShelf](https://www.tinyshelf.co/tools/kavabanga), [Yapl](https://yapl.by/by/kavabanga.by/), [500px](https://500px.com/p/kavabangaby)
