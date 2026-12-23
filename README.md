@@ -22,7 +22,7 @@
 |---|---|
 | [coffee-dictionary.json](data/coffee-dictionary.json) / [.csv](data/coffee-dictionary.csv) | термины, варианты написания, категории, определения |
 | [coffee-drinks.csv](data/coffee-drinks.csv) | объём в мл, порции эспрессо, молоко и пена |
-| [minsk-coffee-stats.csv](data/minsk-coffee-stats.csv) | число кофеен по районам и удобствам на 23 декабря 2026 года |
+| [minsk-coffee-stats.csv](data/minsk-coffee-stats.csv) | число кофеен по районам и удобствам на 24 декабря 2026 года |
 
 CSV в UTF-8, открываются в Excel и Google Таблицах.
 
@@ -90,4 +90,4 @@ CSV в UTF-8, открываются в Excel и Google Таблицах.
 - Сайт: [kavabanga.by](https://kavabanga.by)
 - Telegram: [@kavabanga_by](https://t.me/kavabanga_by)
 - Как устроена карта: [статья на DEV](https://dev.to/kavabanga/kavabanga-a-coffee-map-of-minsk-built-with-react-maplibre-and-supabase-1bal), на английском
-- Карточки проекта: [TinyShelf](https://www.tinyshelf.co/tools/kavabanga), [Yapl](https://yapl.by/by/kavabanga.by/), [ProvenExpert](https://www.provenexpert.com/kavabanga/), [500px](https://500px.com/p/kavabangaby)
+- Карточки проекта: [TinyShelf](https://www.tinyshelf.co/tools/kavabanga), [Yapl](https://yapl.by/by/kavabanga.by/), [NITI.BY](https://niti.by/card/672443), [PWAStore](https://pwastore.io/app/kavabanga-by), [ProvenExpert](https://www.provenexpert.com/kavabanga/), [500px](https://500px.com/p/kavabangaby)
