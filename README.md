@@ -89,5 +89,9 @@ CSV в UTF-8, открываются в Excel и Google Таблицах.
 
 - Сайт: [kavabanga.by](https://kavabanga.by)
 - Telegram: [@kavabanga_by](https://t.me/kavabanga_by)
+- Статья: [Где в Минске больше всего кофеен на человека](https://teletype.in/@kavabangaby/kofejni-minska-po-rajonam), сравнение девяти районов
+- Статья: [Сколько миллилитров в эспрессо, капучино и латте](https://kavabangaby.blogspot.com/2026/12/blog-post.html), и где на самом деле больше кофеина
+- Статья: [Где в Минске поиграть в настолки за кофе](https://dtf.ru/boardgames/5493186-luchshie-kofeyni-minska-dlya-nastolnykh-igr), 15 мест, открытых до 23:00 и позже
+- Статья: [Что кофейни не пишут о себе на картах](https://teletype.in/@kavabangaby/kartochki-kofeen-minska), разбор 819 карточек и подсказки владельцам
 - Как устроена карта: [статья на DEV](https://dev.to/kavabanga/kavabanga-a-coffee-map-of-minsk-built-with-react-maplibre-and-supabase-1bal), на английском
 - Карточки проекта: [TinyShelf](https://www.tinyshelf.co/tools/kavabanga), [Yapl](https://yapl.by/by/kavabanga.by/), [NITI.BY](https://niti.by/card/672443), [PWAStore](https://pwastore.io/app/kavabanga-by), [ProvenExpert](https://www.provenexpert.com/kavabanga/), [500px](https://500px.com/p/kavabangaby)
